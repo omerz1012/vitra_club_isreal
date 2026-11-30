@@ -26,11 +26,11 @@ export default function Hero() {
         <div className="hero-buttons">
           <a
             href="https://grandvitara.pages.dev/"
-            className="btn-primary"
+            className="btn-primary btn-links"
             target="_blank"
             rel="noopener noreferrer"
           >
-            🔗 הקישורים של הקהילה
+            🔗 אתר הקישורים של המועדון
           </a>
         </div>
       </div>

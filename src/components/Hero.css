@@ -97,6 +97,20 @@
   box-shadow: 0 6px 28px rgba(46,125,50,0.5);
 }
 
+.btn-links {
+  border: 3px solid #fff;
+  border-radius: 100px;
+  padding: 18px 40px;
+  font-size: 1.25rem;
+  font-weight: 800;
+  text-align: center;
+  box-shadow: 0 0 24px rgba(76,175,80,0.65);
+}
+
+.btn-links:hover {
+  box-shadow: 0 0 36px rgba(76,175,80,0.9);
+}
+
 .btn-secondary {
   display: inline-block;
   background: rgba(255,255,255,0.08);
@@ -161,5 +175,5 @@
   .hero-content p { font-size: 0.95rem; }
   .hero-buttons { justify-content: center; }
   .btn-primary, .btn-secondary { padding: 12px 24px; font-size: 0.9rem; }
-  .hero-buttons .btn-primary { padding: 16px 36px; font-size: 1.15rem; }
+  .hero-buttons .btn-links { padding: 16px 28px; font-size: 1.15rem; }
 }
