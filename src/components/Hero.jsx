@@ -23,6 +23,16 @@ export default function Hero() {
           מאגר המידע המקיף ביותר לבעלי גרנד ויטרה בישראל.<br />
           טיפולים, חלקים, מדריכי DIY, וקהילה תומכת.
         </p>
+        <div className="hero-buttons">
+          <a
+            href="https://grandvitara.pages.dev/"
+            className="btn-primary"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            🔗 הקישורים של הקהילה
+          </a>
+        </div>
       </div>
 
       <div className="hero-scroll">

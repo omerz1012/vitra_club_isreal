@@ -159,5 +159,7 @@
 
 @media (max-width: 600px) {
   .hero-content p { font-size: 0.95rem; }
+  .hero-buttons { justify-content: center; }
   .btn-primary, .btn-secondary { padding: 12px 24px; font-size: 0.9rem; }
+  .hero-buttons .btn-primary { padding: 16px 36px; font-size: 1.15rem; }
 }
