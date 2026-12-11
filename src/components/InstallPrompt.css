@@ -1,0 +1,185 @@
+.install-banner {
+  position: fixed;
+  left: 12px;
+  right: 12px;
+  bottom: calc(12px + env(safe-area-inset-bottom));
+  z-index: 900;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 14px;
+  background: var(--bg-card2);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  animation: install-slide-up 0.35s ease-out;
+}
+
+.install-banner-logo {
+  width: 46px;
+  height: 46px;
+  border-radius: 10px;
+  flex-shrink: 0;
+}
+
+.install-banner-text {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-width: 0;
+  line-height: 1.3;
+}
+
+.install-banner-text strong {
+  font-size: 1rem;
+  color: var(--text-primary);
+}
+
+.install-banner-text span {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+.install-banner-btn {
+  flex-shrink: 0;
+  padding: 9px 18px;
+  border: none;
+  border-radius: 999px;
+  background: var(--green);
+  color: #fff;
+  font-family: inherit;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.install-banner-btn:hover {
+  background: var(--green-light);
+}
+
+.install-banner-close {
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  border: none;
+  background: transparent;
+  color: var(--text-muted);
+  font-size: 1.2rem;
+  cursor: pointer;
+}
+
+.install-sheet-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  background: rgba(0, 0, 0, 0.6);
+  animation: install-fade 0.2s ease-out;
+}
+
+.install-sheet {
+  position: relative;
+  width: 100%;
+  max-width: 480px;
+  padding: 28px 22px calc(22px + env(safe-area-inset-bottom));
+  background: var(--bg-card);
+  border-top: 1px solid var(--border);
+  border-radius: 20px 20px 0 0;
+  text-align: center;
+  animation: install-slide-up 0.3s ease-out;
+}
+
+.install-sheet-close {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  display: flex;
+  border: none;
+  background: transparent;
+  color: var(--text-muted);
+  font-size: 1.3rem;
+  cursor: pointer;
+}
+
+.install-sheet-logo {
+  display: block;
+  margin: 0 auto 10px;
+  width: 64px;
+  height: 64px;
+  border-radius: 14px;
+}
+
+.install-sheet h2 {
+  font-size: 1.3rem;
+  margin-bottom: 18px;
+}
+
+.install-steps {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin-bottom: 22px;
+  text-align: right;
+}
+
+.install-steps li {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  font-size: 0.98rem;
+}
+
+.install-steps small {
+  display: block;
+  color: var(--text-muted);
+  font-size: 0.82rem;
+}
+
+.install-step-num {
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: var(--green);
+  color: #fff;
+  font-weight: 700;
+  font-size: 0.9rem;
+}
+
+.install-step-icon {
+  vertical-align: -2px;
+  margin: 0 2px;
+  color: var(--green-light);
+}
+
+.install-sheet-ok {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: var(--radius);
+  background: var(--green);
+  color: #fff;
+  font-family: inherit;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+@keyframes install-slide-up {
+  from { transform: translateY(100%); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+
+@keyframes install-fade {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}

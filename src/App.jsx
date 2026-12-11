@@ -3,6 +3,7 @@ import { Analytics } from '@vercel/analytics/react'
 import Navbar from './components/Navbar'
 import ScrollToTop from './components/ScrollToTop'
 import LaunchCelebration from './components/LaunchCelebration'
+import InstallPrompt from './components/InstallPrompt'
 import Hero from './components/Hero'
 import FriendsClubCta from './components/FriendsClubCta'
 import Stats from './components/Stats'
@@ -85,6 +86,7 @@ export default function App() {
         <Route path="/friends-club" element={<CodeGate><FriendsClubPage /></CodeGate>} />
         <Route path="/news" element={<NewsPage />} />
       </Routes>
+      <InstallPrompt />
       <Analytics />
     </>
   )
