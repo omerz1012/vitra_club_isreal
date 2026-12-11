@@ -38,7 +38,7 @@ const platforms = [
   {
     icon: <FaFacebook />,
     name: 'פייסבוק',
-    count: 6400,
+    count: 6742,
     label: 'חברים בקבוצה',
     color: '#1877f2',
     href: 'https://www.facebook.com/share/g/1PKeizgd1F/',
@@ -47,7 +47,7 @@ const platforms = [
   {
     icon: <FaInstagram />,
     name: 'אינסטגרם',
-    count: 1660,
+    count: 2051,
     label: 'עוקבים',
     color: '#e1306c',
     href: 'https://www.instagram.com/gv4x4_israel?igsh=MW1rMTNqcmFyd3lnbw==',
